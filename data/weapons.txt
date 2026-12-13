@@ -1,0 +1,5 @@
+Sword
+Magic Wand
+Bow
+Hammer
+Axe
